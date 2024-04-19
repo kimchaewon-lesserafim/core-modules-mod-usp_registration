@@ -1,0 +1,10 @@
+Source: mod-usp-registration
+Section: devel
+Priority: optional
+Maintainer: SoftAtHome <support.opensource@softathome.com>
+
+Package: mod-usp-registration
+Architecture: amd64
+Depends: ${shlibs:Depends}
+Description: USP registration module
+ 

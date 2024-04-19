@@ -1,0 +1,18 @@
+%config {
+    name = "mod-usp-registration";
+    %global usp.backend_location = "/usr/bin/mods/usp/mod-amxb-usp.so";
+    %global usp.verify_retry_timeout = 10000;
+    %global usp.broker_controller_uri = "usp:/var/run/usp/broker_controller_path";
+    %global usp.broker_agent_uri = "usp:/var/run/usp/broker_agent_path";
+    %global usp.registrations = []; // TODO: include dir where extra registrations can be added
+}
+
+import "${name}.so" as "${name}";
+
+%define {
+    entry-point mod-usp-registration.usp_registration_main;
+}
+
+%populate {
+    on event "app:start" call usp_registration_start;
+}

@@ -1,0 +1,8 @@
+%config {
+    name = "mod-usp-registration";
+    %global usp.backend_location = "/usr/bin/mods/usp/mod-amxb-usp.so";
+    %global usp.verify_retry_timeout = 10000;
+    %global usp.broker_controller_uri = "usp:/tmp/broker_controller_path";
+    %global usp.broker_agent_uri = "usp:/tmp/broker_agent_path";
+    %global usp.registrations = [];
+}
