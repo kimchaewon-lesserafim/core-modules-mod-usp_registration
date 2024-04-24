@@ -1,3 +1,9 @@
+mod-usp-registration (0.1.1) unstable; urgency=medium
+
+  * opensource component
+
+ -- SAH bot <sahbot@softathome.com>  Wed, 24 Apr 2024 09:04:13 +0000
+
 mod-usp-registration (0.1.0) unstable; urgency=medium
 
   * Only register data models to obuspa when they are available on the bus
