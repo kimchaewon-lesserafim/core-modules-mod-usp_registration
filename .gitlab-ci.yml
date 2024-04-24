@@ -1,7 +1,6 @@
 variables:
-  BUILD_DEPS: libamxc libamxp libamxd libamxb libamxo
   BUILD_TARGET: mod-usp-registration
-  TEST_DEPS: libamxut mod-amxb-dummy
+  PC_PACKAGE_DEPS: libamxc libamxp libamxd libamxb libamxo
 
 include:
   - remote: 'https://gitlab.com/soft.at.home/ci/gitlab-ci/raw/main/ambiorix-default-pipeline.yml'

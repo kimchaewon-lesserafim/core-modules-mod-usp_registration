@@ -1,6 +1,6 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: mod-usp-registration
-Source: https://gitlab.com/soft.at.home/usp/modules/mod_usp_registration
+Source: https://gitlab.com/prpl-foundation/components/core/modules/mod-usp_registration
 
 Files: *
 Copyright: 2024 SoftAtHome

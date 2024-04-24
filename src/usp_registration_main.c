@@ -256,6 +256,7 @@ static void usp_registration_app_clean(void) {
     amxb_close_request(&app.verify_request);
     app.verify_request = NULL;
     app.parser = NULL;
+    app.dm = NULL;
 }
 
 void _usp_registration_start(UNUSED const char* const sig_name,
